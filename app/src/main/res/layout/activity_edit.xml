@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fitsSystemWindows="true" android:orientation="vertical" >
+<com.google.android.material.appbar.MaterialToolbar android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/toolbar" app:title="Товар" app:navigationIcon="?attr/homeAsUpIndicator" />
+<ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+<EditText style="@style/Field" android:id="@+id/name" android:hint="Название" android:inputType="text" android:importantForAutofill="no" />
+<EditText style="@style/Field" android:id="@+id/description" android:hint="Описание" android:inputType="textMultiLine" android:importantForAutofill="no" />
+<Spinner style="@style/Field" android:id="@+id/category" />
+<EditText style="@style/Field" android:id="@+id/price" android:hint="Цена, ₽" android:inputType="number" android:importantForAutofill="no" />
+<com.google.android.material.button.MaterialButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/saveButton" android:text="Сохранить" />
+</LinearLayout></ScrollView>
+</LinearLayout>

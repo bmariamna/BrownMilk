@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fitsSystemWindows="true" android:orientation="vertical" >
+<com.google.android.material.appbar.MaterialToolbar android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/toolbar" app:title="Восстановление пароля" app:navigationIcon="?attr/homeAsUpIndicator" />
+<ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+<EditText style="@style/Field" android:id="@+id/email" android:hint="Почта" android:inputType="textEmailAddress|text" android:importantForAutofill="no" />
+<EditText style="@style/Field" android:id="@+id/secret" android:hint="Секретное слово" android:inputType="text" android:importantForAutofill="no" />
+<EditText style="@style/Field" android:id="@+id/password" android:hint="Новый пароль" android:inputType="textPassword|text" android:importantForAutofill="no" />
+<com.google.android.material.button.MaterialButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/saveButton" android:text="Сменить пароль" />
+</LinearLayout></ScrollView>
+</LinearLayout>

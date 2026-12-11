@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fitsSystemWindows="true" android:orientation="vertical" >
+<com.google.android.material.appbar.MaterialToolbar android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/toolbar" app:title="Профиль" app:navigationIcon="?attr/homeAsUpIndicator" />
+<androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+<ImageView android:id="@+id/avatar" android:layout_width="112dp" android:layout_height="112dp" android:layout_gravity="center" android:scaleType="centerCrop" android:contentDescription="Фото профиля" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/name" android:textSize="22sp" android:text="" android:gravity="center" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/email" android:textSize="15sp" android:text="" android:gravity="center" />
+<LinearLayout android:id="@+id/photoButtons" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center">
+<com.google.android.material.button.MaterialButton style="?attr/borderlessButtonStyle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/galleryButton" android:text="Из галереи" />
+<com.google.android.material.button.MaterialButton style="?attr/borderlessButtonStyle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/cameraButton" android:text="Камера" />
+</LinearLayout>
+<com.google.android.material.materialswitch.MaterialSwitch android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/darkSwitch" android:text="Тёмная тема" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/ordersTitle" android:textSize="20sp" android:text="Последние заказы" android:paddingVertical="8dp" />
+<androidx.recyclerview.widget.RecyclerView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+<com.google.android.material.button.MaterialButton style="?attr/materialButtonOutlinedStyle" android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/logoutButton" android:text="Выйти" />
+</LinearLayout></androidx.core.widget.NestedScrollView>
+</LinearLayout>
