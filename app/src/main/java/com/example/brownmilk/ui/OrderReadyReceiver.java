@@ -12,7 +12,6 @@ import android.os.SystemClock;
 
 import com.example.brownmilk.R;
 
-/** Локальное напоминание о готовности заказа */
 public class OrderReadyReceiver extends BroadcastReceiver {
     @Override
     public void onReceive(Context context, Intent intent) {

@@ -7,7 +7,6 @@ import java.io.InputStreamReader;
 import java.net.HttpURLConnection;
 import java.net.URL;
 
-/** Внешнее API Open-Meteo (без ключа). Вызывать только из фонового потока. */
 public final class WeatherApi {
     private static final String URL_MOSCOW =
             "https://api.open-meteo.com/v1/forecast?latitude=55.75&longitude=37.62&current=temperature_2m";

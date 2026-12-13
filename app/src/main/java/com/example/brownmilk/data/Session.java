@@ -10,7 +10,6 @@ public class Session {
         prefs = context.getSharedPreferences("session", Context.MODE_PRIVATE);
     }
 
-    /** -1: ещё не входил, 0: гость, больше 0: пользователь */
     public long getUserId() {
         return prefs.getLong("userId", -1);
     }

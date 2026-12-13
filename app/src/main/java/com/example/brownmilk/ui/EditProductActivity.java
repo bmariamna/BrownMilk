@@ -13,7 +13,6 @@ import com.example.brownmilk.domain.Product;
 import com.example.brownmilk.domain.User;
 import com.example.brownmilk.domain.Validator;
 
-/** Добавление и редактирование товара (только администратор) */
 public class EditProductActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
